@@ -1,0 +1,14 @@
+﻿split,source,label,captures,doh_rows
+test_known,Chrome,0,7,708
+test_known,Firefox,0,2,3531
+test_known,dns2tcp,1,857,33494
+test_known,dnscat2,1,1442,7154
+test_unseen,iodine,1,5510,46580
+train,Chrome,0,9,2120
+train,Firefox,0,3,10042
+train,dns2tcp,1,1083,100493
+train,dnscat2,1,2157,21462
+validation,Chrome,0,8,706
+validation,Firefox,0,1,2700
+validation,dns2tcp,1,858,33499
+validation,dnscat2,1,1441,7154

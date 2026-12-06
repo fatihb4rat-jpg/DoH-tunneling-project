@@ -1,0 +1,6 @@
+﻿source,label,captures,captures_with_doh,raw_rows,doh_true,doh_false,invalid_doh
+Chrome,0,24,24,545464,3534,541930,0
+Firefox,0,6,6,371836,16273,355563,0
+dns2tcp,1,2800,2798,167517,167486,31,0
+dnscat2,1,5280,5040,35854,35770,84,0
+iodine,1,5521,5510,46598,46580,18,0

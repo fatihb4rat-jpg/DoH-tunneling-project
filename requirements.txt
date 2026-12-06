@@ -1,0 +1,7 @@
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+scikit-learn>=1.4
+shap>=0.45
+matplotlib>=3.8
+joblib>=1.3

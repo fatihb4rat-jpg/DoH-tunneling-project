@@ -1,0 +1,28 @@
+# Raw datasets (4.15 GB / 100k+ files — see README.md for download links)
+data/
+
+# Python & Jupyter cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+
+# OS / Editor / Office temp lock artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+
+# Local drafts, logs, and personal Turkish study/Q&A notes
+docs/Code_and_Pipeline_Documentation_EN.pdf
+docs/Explainable DoH Tunneling Detection - Final Presentation.pptx
+docs/Explainable DoH Tunneling Detection - Final Presentation v2.pptx
+docs/Explainable DoH Tunneling Detection - Final Presentation v2 - updated.pptx
+docs/Explainable DoH Tunneling Detection - Final Presentation v2 - with notes.pptx
+docs/Sunum_Kod_Savunma_Rehberi_TR.pdf
+docs/proje_gunlugu.md
+docs/kod_aciklamasi.md
+sonuclar/overview.md

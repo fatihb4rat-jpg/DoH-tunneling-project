@@ -1,0 +1,9 @@
+﻿model,source,flows,alarms,metric,rate
+dummy_prior,Chrome,706,0,FPR,0.0
+dummy_prior,Firefox,2700,0,FPR,0.0
+dummy_prior,dns2tcp,33499,0,recall,0.0
+dummy_prior,dnscat2,7154,0,recall,0.0
+logistic,Chrome,706,10,FPR,0.014164305949008499
+logistic,Firefox,2700,24,FPR,0.008888888888888889
+logistic,dns2tcp,33499,3283,recall,0.0980029254604615
+logistic,dnscat2,7154,1837,recall,0.2567794240984065

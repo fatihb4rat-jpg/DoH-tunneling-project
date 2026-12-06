@@ -1,0 +1,13 @@
+﻿model,source,flows,alarms,metric,rate
+dummy_prior,Chrome,706,0,FPR,0.0
+dummy_prior,Firefox,2700,0,FPR,0.0
+dummy_prior,dns2tcp,33499,0,recall,0.0
+dummy_prior,dnscat2,7154,0,recall,0.0
+logistic,Chrome,706,10,FPR,0.014164305949008499
+logistic,Firefox,2700,24,FPR,0.008888888888888889
+logistic,dns2tcp,33499,3209,recall,0.09579390429565061
+logistic,dnscat2,7154,1820,recall,0.25440313111545987
+random_forest,Chrome,706,2,FPR,0.0028328611898017
+random_forest,Firefox,2700,32,FPR,0.011851851851851851
+random_forest,dns2tcp,33499,33487,recall,0.9996417803516523
+random_forest,dnscat2,7154,7154,recall,1.0
